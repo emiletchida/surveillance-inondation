@@ -1,13 +1,4 @@
 {
   "fluvial": {},
-  "pluvial": [
-    "secteur Le Domaine|avertissement de pluie verglaçante",
-    "secteur de Dorval Lodge|avertissement de pluie verglaçante",
-    "secteur de La Minerve - rivière Rouge|avertissement de pluie verglaçante",
-    "secteur de Mont-Laurier|avertissement de pluie verglaçante",
-    "secteur de Mont-Tremblant - Sainte-Agathe|avertissement de pluie verglaçante",
-    "secteur de Saint-Donat - parc du Mont-Tremblant|avertissement de pluie verglaçante",
-    "secteur de Saint-Michel-des-Saints|avertissement de pluie verglaçante",
-    "secteur de Sainte-Adèle - Saint-Sauveur|avertissement de pluie verglaçante"
-  ]
+  "pluvial": []
 }
