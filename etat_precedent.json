@@ -1,4 +1,21 @@
 {
   "fluvial": {},
-  "pluvial": []
+  "pluvial": [
+    "secteur Le Domaine|avertissement de pluie verglaçante",
+    "secteur d'Amos|avertissement de pluie verglaçante",
+    "secteur de Berthierville - Saint-Gabriel|avertissement de pluie verglaçante",
+    "secteur de Dorval Lodge|avertissement de pluie verglaçante",
+    "secteur de La Sarre|avertissement de pluie verglaçante",
+    "secteur de Malartic|avertissement de pluie verglaçante",
+    "secteur de Mont-Tremblant - Sainte-Agathe|avertissement de pluie verglaçante",
+    "secteur de Parent|avertissement de pluie verglaçante",
+    "secteur de Rawdon - Joliette|avertissement de pluie verglaçante",
+    "secteur de Rouyn|avertissement de pluie verglaçante",
+    "secteur de Saint-Donat - parc du Mont-Tremblant|avertissement de pluie verglaçante",
+    "secteur de Saint-Michel-des-Saints|avertissement de pluie verglaçante",
+    "secteur de Sainte-Adèle - Saint-Sauveur|avertissement de pluie verglaçante",
+    "secteur de Senneterre|avertissement de pluie verglaçante",
+    "secteur de Val d'Or - Louvicourt|avertissement de pluie verglaçante",
+    "secteur de Ville-Marie|avertissement de pluie verglaçante"
+  ]
 }
