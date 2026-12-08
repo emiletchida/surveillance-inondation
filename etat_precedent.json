@@ -13,10 +13,5 @@
     "Scott": "État normal",
     "Beauceville": "État normal"
   },
-  "pluvial": [
-    "secteur de Chandler|avertissement de pluie",
-    "secteur de New Carlisle - Port-Daniel|avertissement de pluie",
-    "secteur de New Richmond - Bonaventure|avertissement de pluie",
-    "secteur de Percé|avertissement de pluie"
-  ]
+  "pluvial": []
 }
