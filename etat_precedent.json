@@ -13,5 +13,11 @@
     "Scott": "État normal",
     "Beauceville": "État normal"
   },
-  "pluvial": []
+  "pluvial": [
+    "secteur de Baie-Saint-Paul|avertissement de pluie",
+    "secteur de Côte-de-Beaupré - L'Île d'Orléans|avertissement de pluie",
+    "secteur de Portneuf|avertissement de pluie",
+    "secteur de Québec|avertissement de pluie",
+    "secteur de Valcartier - Stoneham|avertissement de pluie"
+  ]
 }
