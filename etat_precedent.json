@@ -14,10 +14,18 @@
     "Beauceville": "État normal"
   },
   "pluvial": [
-    "secteur de Baie-Saint-Paul|avertissement de pluie",
-    "secteur de Côte-de-Beaupré - L'Île d'Orléans|avertissement de pluie",
-    "secteur de Portneuf|avertissement de pluie",
-    "secteur de Québec|avertissement de pluie",
-    "secteur de Valcartier - Stoneham|avertissement de pluie"
+    "Témiscouata|avertissement de pluie verglaçante",
+    "secteur Le Bic - Rimouski|avertissement de pluie verglaçante",
+    "secteur d'Amqui|avertissement de pluie verglaçante",
+    "secteur de Grande-Rivière - Cascapédia|avertissement de pluie verglaçante",
+    "secteur de Kamouraska|avertissement de pluie verglaçante",
+    "secteur de Matapédia|avertissement de pluie verglaçante",
+    "secteur de Mont-Joli|avertissement de pluie verglaçante",
+    "secteur de Murdochville|avertissement de pluie verglaçante",
+    "secteur de Pohénégamook|avertissement de pluie verglaçante",
+    "secteur de Rivière-du-Loup|avertissement de pluie verglaçante",
+    "secteur de Trois-Pistoles|avertissement de pluie verglaçante",
+    "secteur de la réserve faunique de Rimouski|avertissement de pluie verglaçante",
+    "secteur du Mont-Albert|avertissement de pluie verglaçante"
   ]
 }
