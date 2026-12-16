@@ -14,6 +14,10 @@
     "Beauceville": "État normal"
   },
   "pluvial": [
+    "Anticosti|avertissement de pluie verglaçante",
+    "Blanc-Sablon|avertissement de pluie verglaçante",
+    "Chevery|avertissement de pluie verglaçante",
+    "Natashquan|avertissement de pluie verglaçante",
     "Témiscouata|avertissement de pluie verglaçante",
     "secteur Le Bic - Rimouski|avertissement de pluie verglaçante",
     "secteur d'Amqui|avertissement de pluie verglaçante",
@@ -22,10 +26,12 @@
     "secteur de Matapédia|avertissement de pluie verglaçante",
     "secteur de Mont-Joli|avertissement de pluie verglaçante",
     "secteur de Murdochville|avertissement de pluie verglaçante",
+    "secteur de Percé|avertissement de pluie verglaçante",
     "secteur de Pohénégamook|avertissement de pluie verglaçante",
     "secteur de Rivière-du-Loup|avertissement de pluie verglaçante",
     "secteur de Trois-Pistoles|avertissement de pluie verglaçante",
     "secteur de la réserve faunique de Rimouski|avertissement de pluie verglaçante",
-    "secteur du Mont-Albert|avertissement de pluie verglaçante"
+    "secteur du Mont-Albert|avertissement de pluie verglaçante",
+    "secteur du parc national de Forillon - Gaspé|avertissement de pluie verglaçante"
   ]
 }
