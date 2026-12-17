@@ -13,10 +13,5 @@
     "Scott": "État normal",
     "Beauceville": "État normal"
   },
-  "pluvial": [
-    "Anticosti|avertissement de pluie verglaçante",
-    "Blanc-Sablon|avertissement de pluie verglaçante",
-    "Chevery|avertissement de pluie verglaçante",
-    "Natashquan|avertissement de pluie verglaçante"
-  ]
+  "pluvial": []
 }
