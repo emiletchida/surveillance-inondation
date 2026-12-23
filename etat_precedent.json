@@ -1,7 +1,7 @@
 {
   "fluvial": {
     "Saint-Georges": "État normal",
-    "Saint-Joseph-de-Beauce": "Désactivée",
+    "Saint-Joseph-de-Beauce": "État normal",
     "Sainte-Marie": "État normal",
     "023427": "État normal",
     "023429": "État normal",
@@ -16,7 +16,9 @@
   "pluvial": [
     "Baie-Comeau|avertissement de pluie verglaçante",
     "Chibougamau|avertissement de pluie verglaçante",
+    "Fermont|avertissement de pluie verglaçante",
     "Matane|avertissement de pluie verglaçante",
+    "Schefferville|avertissement de pluie verglaçante",
     "Témiscouata|avertissement de pluie verglaçante",
     "secteur Le Bic - Rimouski|avertissement de pluie verglaçante",
     "secteur Les Escoumins|avertissement de pluie verglaçante",
