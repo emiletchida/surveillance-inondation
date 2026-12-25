@@ -1,12 +1,12 @@
 {
   "fluvial": {
-    "Saint-Georges": "En surveillance",
-    "Saint-Joseph-de-Beauce": "État normal",
+    "Saint-Georges": "État normal",
+    "Saint-Joseph-de-Beauce": "En surveillance",
     "Sainte-Marie": "État normal",
     "023427": "État normal",
     "023429": "En surveillance",
     "023446": "État inconnu",
-    "Vallée-Jonction": "État normal",
+    "Vallée-Jonction": "En surveillance",
     "023448": "État inconnu",
     "Lévis": "État inconnu",
     "023402": "En surveillance",
@@ -14,15 +14,12 @@
     "Beauceville": "En surveillance"
   },
   "pluvial": [
-    "Baie-Comeau|avertissement de pluie",
     "Blanc-Sablon|avertissement de pluie",
     "Chevery|avertissement de pluie",
     "Minganie|avertissement de pluie",
     "Natashquan|avertissement de pluie",
-    "secteur Les Escoumins|avertissement de pluie",
     "secteur de Baie-Trinité|avertissement de pluie",
     "secteur de Chandler|avertissement de pluie",
-    "secteur de Forestville|avertissement de pluie",
     "secteur de New Carlisle - Port-Daniel|avertissement de pluie",
     "secteur de New Richmond - Bonaventure|avertissement de pluie",
     "secteur de Percé|avertissement de pluie",
