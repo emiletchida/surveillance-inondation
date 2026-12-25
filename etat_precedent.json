@@ -1,6 +1,6 @@
 {
   "fluvial": {
-    "Saint-Georges": "État normal",
+    "Saint-Georges": "En surveillance",
     "Saint-Joseph-de-Beauce": "État normal",
     "Sainte-Marie": "État normal",
     "023427": "État normal",
@@ -9,9 +9,9 @@
     "Vallée-Jonction": "État normal",
     "023448": "État inconnu",
     "Lévis": "État inconnu",
-    "023402": "État normal",
-    "Scott": "État normal",
-    "Beauceville": "État normal"
+    "023402": "En surveillance",
+    "Scott": "En surveillance",
+    "Beauceville": "En surveillance"
   },
   "pluvial": [
     "Baie-Comeau|avertissement de pluie",
@@ -20,38 +20,13 @@
     "Minganie|avertissement de pluie",
     "Natashquan|avertissement de pluie",
     "secteur Les Escoumins|avertissement de pluie",
-    "secteur de Baie-Saint-Paul|avertissement de pluie",
     "secteur de Baie-Trinité|avertissement de pluie",
-    "secteur de Berthierville - Saint-Gabriel|avertissement de pluie",
     "secteur de Chandler|avertissement de pluie",
-    "secteur de Côte-de-Beaupré - L'Île d'Orléans|avertissement de pluie",
     "secteur de Forestville|avertissement de pluie",
-    "secteur de La Malbaie|avertissement de pluie",
-    "secteur de Lac-aux-Sables|avertissement de pluie",
-    "secteur de Lachute|avertissement de pluie",
-    "secteur de Louiseville|avertissement de pluie",
-    "secteur de Low - Wakefield|avertissement de pluie",
-    "secteur de Mascouche|avertissement de pluie",
-    "secteur de Matawin - parc national de la Mauricie|avertissement de pluie",
-    "secteur de Mont-Tremblant - Sainte-Agathe|avertissement de pluie",
     "secteur de New Carlisle - Port-Daniel|avertissement de pluie",
     "secteur de New Richmond - Bonaventure|avertissement de pluie",
-    "secteur de Papineauville - Chénéville|avertissement de pluie",
     "secteur de Percé|avertissement de pluie",
-    "secteur de Portneuf|avertissement de pluie",
-    "secteur de Québec|avertissement de pluie",
-    "secteur de Rawdon - Joliette|avertissement de pluie",
     "secteur de Restigouche - Carleton|avertissement de pluie",
-    "secteur de Saint-Donat - parc du Mont-Tremblant|avertissement de pluie",
-    "secteur de Saint-Eustache|avertissement de pluie",
-    "secteur de Saint-Jérôme|avertissement de pluie",
-    "secteur de Saint-Michel-des-Saints|avertissement de pluie",
-    "secteur de Sainte-Adèle - Saint-Sauveur|avertissement de pluie",
-    "secteur de Sainte-Anne-de-la-Pérade|avertissement de pluie",
-    "secteur de Sept-Îles - Port-Cartier|avertissement de pluie",
-    "secteur de Shawinigan|avertissement de pluie",
-    "secteur de Trois-Rivières|avertissement de pluie",
-    "secteur de Valcartier - Stoneham|avertissement de pluie",
-    "secteur de la rivière du Lièvre|avertissement de pluie"
+    "secteur de Sept-Îles - Port-Cartier|avertissement de pluie"
   ]
 }
