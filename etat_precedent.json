@@ -11,14 +11,7 @@
     "Lévis": "État inconnu",
     "023402": "En surveillance",
     "Scott": "En surveillance",
-    "Beauceville": "En surveillance"
+    "Beauceville": "État normal"
   },
-  "pluvial": [
-    "Blanc-Sablon|avertissement de pluie",
-    "Chevery|avertissement de pluie",
-    "Minganie|avertissement de pluie",
-    "Natashquan|avertissement de pluie",
-    "secteur de Baie-Trinité|avertissement de pluie",
-    "secteur de Sept-Îles - Port-Cartier|avertissement de pluie"
-  ]
+  "pluvial": []
 }
