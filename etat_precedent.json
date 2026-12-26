@@ -2,7 +2,7 @@
   "fluvial": {
     "Saint-Georges": "État normal",
     "Saint-Joseph-de-Beauce": "En surveillance",
-    "Sainte-Marie": "État normal",
+    "Sainte-Marie": "En surveillance",
     "023427": "État normal",
     "023429": "En surveillance",
     "023446": "État inconnu",
@@ -19,11 +19,6 @@
     "Minganie|avertissement de pluie",
     "Natashquan|avertissement de pluie",
     "secteur de Baie-Trinité|avertissement de pluie",
-    "secteur de Chandler|avertissement de pluie",
-    "secteur de New Carlisle - Port-Daniel|avertissement de pluie",
-    "secteur de New Richmond - Bonaventure|avertissement de pluie",
-    "secteur de Percé|avertissement de pluie",
-    "secteur de Restigouche - Carleton|avertissement de pluie",
     "secteur de Sept-Îles - Port-Cartier|avertissement de pluie"
   ]
 }
