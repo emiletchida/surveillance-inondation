@@ -13,5 +13,10 @@
     "Scott": "État normal",
     "Beauceville": "État normal"
   },
-  "pluvial": []
+  "pluvial": [
+    "secteur de Chandler|avertissement de pluie",
+    "secteur de New Carlisle - Port-Daniel|avertissement de pluie",
+    "secteur de Percé|avertissement de pluie",
+    "secteur du parc national de Forillon - Gaspé|avertissement de pluie"
+  ]
 }
